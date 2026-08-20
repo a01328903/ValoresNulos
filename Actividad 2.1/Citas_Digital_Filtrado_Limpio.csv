@@ -1,0 +1,678 @@
+BDC ,Fecha,Nombre Cliente ,Telefono ,Estatus de Lead,Potencial de compra,PDM,SDC,Venta,Asesor Asignado,¿Por que no ha visitado la agencia?,¿Por que no hay solicitud de credito?,¿Por que no hubo prueba de manejo ?,¿Por que no hubo proceso wow?,¿Por que se asigno antes de vistar piso?
+Saul ,NO ESPECIFICADO,Guillermo ,NO ESPECIFICADO,Finalizado ,0.9,1.0,0.0,0.0,Nancy,"Ya visito la Agencia  el dia jueves 17, interesado en GN8 PHEV ","Pide arrendamiento, unicamente se esta en espera de contacto con el contador, posibilidad de compra 90%","Si, hizo prueba de manejo ","Si recibio procesos wow, estuvo en la agencia mas de 3hrs ","No, se espero a que visitara la agencia para ser asignado "
+Saul ,NO ESPECIFICADO,Roberto ,NO ESPECIFICADO,Finalizado ,0.4,0.0,0.0,0.0,Victor ,Ya visito la Agencia  el dia 3 de abril ,Por que primero queria manejar las unidad ,No habia unidad GS8 HEV para prueba de manejo ,"Si recibio procesos wow, sin embargo no quizo nada de lo que se le ofrecio como amenidad ",Se asigno hasta que visitara Piso 
+Saul ,NO ESPECIFICADO,Irving ,NO ESPECIFICADO,Finalizado ,0.85,0.0,0.0,0.0,Alan ,Ya visito la agencia el dia 21 de abril ,"Firmo solicitud, sin embargo despues comento que seria contado solo que venta su auto, ya esta en proceso de venta ",Por que no habia unidad para prueba de manejo ,"Si se realizo el proceso wow, los clientes se quedaron hasta las 9:00 PM",Se asigno hasta que visitara Piso 
+Saul ,NO ESPECIFICADO,Oswaldo ,NO ESPECIFICADO,Venta ,0.9,0.0,0.0,1.0,Mauricio ,El cliente vive en Tabasco Villahermosa,Sera compra de contado,"Ya la manejo en Villahermosa, sin embargo por promocion y disponibilidad la comprara con nosotros","Las veces que se le ha marcado, agradece mucho la atencion por BDC y por el seguimiento continuo","Necesitabamos sacar el apartado, por eso se asigno antes, quedo de depositar el 23 de abril "
+Saul ,NO ESPECIFICADO,Rodrigo ,NO ESPECIFICADO,Finalizado ,0.9,1.0,0.0,0.0,Mauricio ,"Visito la agencia el mes pasado, y nos visita nuevamente el 23 de abril ",Hoy visita nuevamente la agencia y se firma solicitud ,"La primera vez que nos visito, realizo PDM",Si recibio el proceso wow la primera vez que nos visito ,"Se asigno hasta que visitara Piso  la primera vez, y se da nuevamnete el seguimiento con ese asesor "
+Saul ,NO ESPECIFICADO,Antonio,NO ESPECIFICADO,Activo ,0.85,1.0,1.0,0.0,Mauricio ,Visito la agencia el dia 13 de abril,Si hubo solicitud de credito ,Si realizo prueba de manejo ,"Lo resivio por parte del asesor, ya que el dia domingo la Hosstes descansa ",Se asigno hasta que visitara Piso 
+Saul ,NO ESPECIFICADO,Juan Carlos,NO ESPECIFICADO,Finalizado ,0.2,0.0,0.0,0.0,Ricardo ,"Se programo la visita dos dias, pero nunca asistio ",Comento que firmaba en cuando visitara la agencia ,No visito la agencia ,El el proceso de BDC siempre hubo la atencion adecuada y seguimiento ,Se asgino antes por recomendacion de Gerencia de ventas 
+Saul ,NO ESPECIFICADO,Jose Alfredo ,NO ESPECIFICADO,Finalizado ,0.5,1.0,0.0,0.0,Mauricio ,Visito la agencia el dia 13 de abril,Se le compartio cotizacion de arrendamiento sin embargo comenta que saldria del estado y posteriormente se comunicaria ,Se realizo PDM en EMkOO HEV,Si hubo por parte del asesor,Se asigno hasta que visitara Piso 
+Saul ,NO ESPECIFICADO,Jacinto ,NO ESPECIFICADO,Finalizado ,0.8,0.0,0.0,0.0,Nancy,No ha visitado la agencia por temas de trabajo ,"Se esta trabajando en ello, sin embargo el cliente tarda en responder",Por que no ha visitado la agencia ,Por parte de BDC siempre se es cortes y amable ,Se asgino antes por recomendacion de Gerencia de ventas 
+Saul ,NO ESPECIFICADO,Felipe ,NO ESPECIFICADO,Finalizado ,0.8,1.0,0.0,0.0,Alan ,Se le complicaba asitir sin embargo se le llevo la unidad a su casa,Por que comenta que lo esta platicando con su esposa y da respuesta esta semana ,Si hubo prueba de manejo a domicilio ,"Si lo hubo por parte dell asesor, quedo muy contento ",Se asgino antes por recomendacion de Gerencia de ventas
+Saul ,NO ESPECIFICADO,Luz Mercedes,NO ESPECIFICADO,Venta ,1.0,1.0,1.0,1.0,Mauricio ,Si visito la agencia ,Si hubo solicitud de credito ,Si realizo prueba de manejo ,Si  recibio el proceso wow,Se asigno hasta que visitara Piso 
+Antonio,NO ESPECIFICADO,Enrique,NO ESPECIFICADO,Finalizado ,0.8,1.0,1.0,0.0,Alan ,Cita efectiva,capacidad de pago,Si realizo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Esteban ,NO ESPECIFICADO,Finalizado ,0.6,0.0,0.0,0.0,Aurelio ,No ha visitado la agencia por que primero queria saber estatus de su credito ,"El cliente esta en toda la disposicion de  compartir papeles, pero se asigno a asesor y el lead dejo de dar respuesta ",No concreto cita efectiva el vendedor ,Por parte de BDC siempre se es cortes y amable ,Se asgino antes por recomendacion de Gerencia de ventas
+Saul ,NO ESPECIFICADO,Ramon ,NO ESPECIFICADO,Finalizado ,0.9,1.0,1.0,0.0,Eduardo ,Ya la visito anteriormente sin embargo este mes aun no ,Hay credito autorizado ,"Ya hizo prueba de manejo, en mes anterior ",El cliente esta muy satisfecho con la atencion por parte de BDC y APV,Se asigno hasta visita en Plaza angelopolis 
+Saul ,NO ESPECIFICADO,Jose de Jesus ,NO ESPECIFICADO,Finalizado ,0.6,1.0,0.0,0.0,Alan ,Ya visito la agencia,El apv comenta que no tiene forma de demostrat ingresos ,No quizo realizar su prueba de manejo ,Se realizo el proceso wow por parte del asesor ,Se asigno hasta que visitara Piso 
+Saul ,NO ESPECIFICADO,Mugdel Janer Morales,NO ESPECIFICADO,Venta ,0.8,0.0,1.0,0.0,Victor ,Ya  visito la agencia,Esta en analisis,"No tenia tiempo, comenta tener prisa",Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Carlos Alberto Rios,NO ESPECIFICADO,Activo ,0.8,0.0,1.0,0.0,Mauricio ,Ya visito la agencia,Ingresan por Mstar,No trajo licencia,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Vicente Cortes  ,NO ESPECIFICADO,Finalizado ,0.6,1.0,0.0,0.0,Alan ,Ya visito la agencia,Comento mandar papeles y dejo de contestar,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Angel  ,NO ESPECIFICADO,Venta ,1.0,1.0,1.0,1.0,pedro,ya visito la agencia,compro de contado,Si realizo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Jorge Luis Nunez ,NO ESPECIFICADO,Activo ,0.8,1.0,0.0,0.0,Mauricio ,Ya visito la agencia,Primero quiere que la vea su esposa,Si realizo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Mercy,NO ESPECIFICADO,Finalizado ,0.2,1.0,0.0,0.0,pedro,ya visito la agencia,"No quizo, solo queria boletos del cine",Si realizo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Antonio Rodriguez,NO ESPECIFICADO,Activo ,0.8,1.0,0.0,0.0,Alan ,ya visito la agencia,"ya ingreso, le faltan mas estados de cuenta",Si realizo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Juan Colotl  ,NO ESPECIFICADO,Activo ,0.7,0.0,1.0,0.0,Laura,ya visito la agencia,Ya se ingreso esta en analisis,Se le ofrecio pero no quizo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Samuel Salamanca,NO ESPECIFICADO,Acitvo ,0.8,0.0,0.0,0.0,pedro,ya visito la agencia,Quizo conocer primero la unidad,Si realizo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Christoph Vega,NO ESPECIFICADO,Activo ,0.8,0.0,0.0,0.0,Mauricio ,ya visito la agencia,"solo vio la unidad, su bb estubo desinquieta decidieron retirarse",su bb estubo desinquieta decidieron retirarse,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Jose Campos ,NO ESPECIFICADO,Activo ,0.7,0.0,1.0,0.0,Ricardo ,Ya visito la agencia el dia 24 de abril ,"Es arrendamiento, y esta solo en decidir la unidad ","La unidad no estaba en la agencia, y no habia GS4 habilitada para PDM",Si recibio la atencion ,Por indicaciones de gerencia de ventas
+Saul ,NO ESPECIFICADO,Roberto Luis Pacheco,NO ESPECIFICADO,Activo ,0.4,0.0,0.0,0.0,Pedro,"Ya visito la agencia, llego desde Oaxaca ",Comenta que la unidad ,Le gusto la unidad pero comenta que no es para el ,Recibio la atencion ,Se asigno hasta que visitara Piso 
+Antonio,NO ESPECIFICADO,Carlos  Texis  Rodriguez  ,NO ESPECIFICADO,Venta ,1.0,1.0,1.0,1.0,Alan ,Ya visito la agencia,Ya se ingreso solicitud,Ya se realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Javier Pazos,NO ESPECIFICADO,Acitvo ,0.7,1.0,1.0,0.0,Eduardo ,Ya visito la agencia,Ya se ingreso solicitud,Ya se realizo prueba de manejo,Recibio la atencion,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Roberto Portilla,NO ESPECIFICADO,Activo ,0.7,0.0,0.0,0.0,Victor ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,Se asigna en la visita
+Antonio ,NO ESPECIFICADO,Julian marin castillo,NO ESPECIFICADO,Activo ,0.8,1.0,0.0,0.0,Aurelio ,Ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Citas efectivas,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Saul ,NO ESPECIFICADO,13,Toño,11,0.75,9.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+MAYO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Edgar Becerril,NO ESPECIFICADO,Venta,0.8,1.0,1.0,1.0,Ricardo ,Ya visito la agencia,"No tenia tiempo, quedo de mandar la informacion",Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Quetzalli Fernanda,NO ESPECIFICADO,Acitvo ,0.8,1.0,1.0,0.0,Ricardo ,Ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,Recibio la atencion,NO ESPECIFICADO
+Saul ,NO ESPECIFICADO,Antonio ,NO ESPECIFICADO,Finalizado,0.9,1.0,0.0,0.0,Mauricio ,Visito la Agencia el dia 1 de Mayo ,Por que primero quiere vender su sentra,Realizo PDM en Emkoo,Si hubo por parte del asesor,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Estela Hernandez,NO ESPECIFICADO,Finalizado ,0.7,1.0,1.0,0.0,Mauricio ,Visito Custom 2 veces para ver emzoom ,Ya lleno la solicitud de credito ,Ya se realizo prueba de manejo en Apizaco ,Recibio la atencion ,Ocupa asesoria tecnica y visita en tlaxcala 
+Saul ,NO ESPECIFICADO,Arturo Sanchez ,NO ESPECIFICADO,Finalizado ,0.9,1.0,1.0,0.0,Referido Pablo,Nos visita el dia de hoy ,lleno papeles para credito ,Si hubo prueba de manejo ,Recibio la atencion ,Lead referido pero tratado en Digital
+Antonio,NO ESPECIFICADO,Anselmo Villarreal Rodas,NO ESPECIFICADO,Finalizado,0.7,1.0,1.0,0.0,Eduardo ,Ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Andres Fernandez Martinez ,NO ESPECIFICADO,Finalizado,0.9,1.0,0.0,0.0,Eduardo ,Lo visitamos en su casa,Ya se ingreso solicitud,Espera GS8 H,NO ESPECIFICADO,NO ESPECIFICADO
+Saul ,NO ESPECIFICADO,Ulises Alejo ,NO ESPECIFICADO,Finalizado ,0.8,1.0,0.0,0.0,Nancy,Ya visito la agencia el dia domingo 11,Ya se paso a precalificar ,Si hizo prueba de manejo y le encanto la unidad ,Recibio la atencion ,Se asigno hasta el momento de la visita 
+Saul ,NO ESPECIFICADO,Jose alberto ,NO ESPECIFICADO,Finalizado ,0.7,0.0,0.0,0.0,Aurelio ,Ya nos visito el dia 12 de mayo ,No quizo dejar INE pero asegura que compra ,Si realizo prueba de manejo ,Recibio la atencion,Se asigno hasta el momento de la visita 
+Saul ,NO ESPECIFICADO,Adilene Ruiz,NO ESPECIFICADO,Venta,0.9,1.0,1.0,1.0,Mauricio ,Ya nos visito el dia 13 de mayo,Ya hay solicitud aprobada por Mstart ,Si realizo prueba de manejo ,Recibio la atencion,Se asgino hasta la visita en piso 
+Saul ,NO ESPECIFICADO,Gerardo garcia ,NO ESPECIFICADO,Finalizado,0.6,1.0,0.0,0.0,Eduardo ,Ya nos visito el dia 13 de mayo ,Pide que su mensualidad no exceda los 6mil ,Si hubo prueba de manejo,"recibio la atencion, se fue muy contento ",Se asigno hasta el momento de la visita 
+Saul ,NO ESPECIFICADO,Erick Calderón,NO ESPECIFICADO,Finalizado ,0.8,1.0,0.0,0.0,Ricardo ,Ya nos visito el dia  14 de mayo,Es arrendamiento y se esta en espera de contacto,No habia unidad GS8 disponible en la agencia ,Recibio la atencion ,Se asgino hasta la visita en piso 
+Saul ,NO ESPECIFICADO,Jose Luis,NO ESPECIFICADO,Venta,0.95,1.0,1.0,1.0,Victor ,Ya nos visito el dia 17 de mayo,No quiso dejar solicitud firmada,Si hubo prueba de manejo ,Si recibio la atencion ,Se asigna hasta la visita a piso
+Saul ,NO ESPECIFICADO,Cesar  Aguilar,NO ESPECIFICADO,Venta,0.8,1.0,1.0,1.0,Victor ,El cliente es de Veracruz ,Ya hay credito aprobado,El cliente es de Verazruz,ha recibido la atencion correcta ,Para seguimiento a distancia por el Apv
+Saul ,NO ESPECIFICADO,Christian ,NO ESPECIFICADO,Venta,0.8,1.0,0.0,0.0,Aurelio ,"Ya nos visito, y comenta que nos visitara nuevamnete el dia sabado 24 de mayo",Sera compra de contado ,Se le incistio pero no quizo ,Si recibio la atencion ,Se asigna hasta la visita a piso
+Antonio,NO ESPECIFICADO,Diego Cabrejiz,NO ESPECIFICADO,Activo,0.8,1.0,0.0,1.0,Nancy,Ya visito la agencia,Sera compra de contado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Sergio Osorno,NO ESPECIFICADO,Acitvo ,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Jossmarr Csm Gil,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Pedro/Eduardo,Ya visito la agencia,Quiere que vea la unidad su esposa,Ya realizo prueba de manejo,recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Pedro Bello,NO ESPECIFICADO,Venta,0.8,1.0,1.0,1.0,CASA ,"Visito la agencia y no habia asesor lo atiende pablo, lead del mes de abril ",ya hay solicitud aprobada,Si realizo prueba de manejo ,Recibio la atencion ,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Herrera Erick/Maria del Carmen,NO ESPECIFICADO,Venta,0.75,1.0,1.0,1.0,Pedro,ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,David,NO ESPECIFICADO,Acrivo,0.9,1.0,1.0,0.0,Aurelio ,Nos visito el dia 27 de Mayo,Ya dejo todo para solicitud ,Realizo PDM en Emkoo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Lia Vera,NO ESPECIFICADO,Venta,0.85,1.0,1.0,1.0,Victor ,Ya visito la agencia,ya tiene credito autorizado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Francisco Mier,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Victor ,Ya visito la agencia,NO ESPECIFICADO,Ya realizo prueba de manejo,recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Ricardo Pedraza Perez  ,NO ESPECIFICADO,Activo,0.9,1.0,1.0,1.0,Aurelio ,Ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,recibio la atencion,Se asigna en la visita
+Antonio/Saul ,NO ESPECIFICADO,Clementina ,NO ESPECIFICADO,Venta,0.85,1.0,1.0,1.0,Ricardo ,Lead de base de datos ,Ya ingreso y se autorizo,Si hubo PDM ,recibio la atencion ,Lead de base de datos 
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+JUNIO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Saul ,NO ESPECIFICADO,Aldo Segura ,NO ESPECIFICADO,Finalizado ,0.8,1.0,1.0,0.0,Ricardo ,Nos visito el dia 03 de Mayo,Si hubo solicitud sin embargo salio rechazada,Si hay prueba de manejo ,Recibio la atenciao,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Vladimir,NO ESPECIFICADO,activo,0.7,1.0,0.0,0.0,Pedro,Ya visito la agencia,En proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio ,NO ESPECIFICADO,Daniel,NO ESPECIFICADO,Acitvo ,0.8,1.0,0.0,0.0,Sergio Raymundo,Ya visito la agencia Custom,En proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul,NO ESPECIFICADO,Francisco Santander ,NO ESPECIFICADO,Finalizado,0.9,1.0,0.0,0.0,Alan,Nos visito el dia 08 de junio ,Pretende compra de contado ,Realizo prueba de manejo ,Recibio la atencion ,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Dulce Elizabeth ,NO ESPECIFICADO,Activo ,0.9,1.0,1.0,1.0,Pedro,Nos visito el dia viernes 13 de junio ,Ya esta en analisis ,Si hubo prueba de manejo,Recibio la atencion ,Se asgino hasta la visita en piso 
+Saul ,NO ESPECIFICADO,Fernando ,NO ESPECIFICADO,Venta ,0.9,1.0,1.0,1.0,Alan ,"Nos visito en plaza, ya deposito apartado ",Ya se esta trabajando ,En proceso,Recibio la atenciao,Se asigna por seguimiento
+Antonio,NO ESPECIFICADO,Sergio Figueroa,NO ESPECIFICADO,Venta ,0.85,1.0,1.0,1.0,Sergio Raymundo,Ya visito la agencia,ya esta aprobada,Ya realizo prueba de manejo,Recibio la atencion,Se reasigno por seguimiento
+Antonio,NO ESPECIFICADO,Osvaldo Peña ,NO ESPECIFICADO,Acitvo ,0.75,1.0,1.0,0.0,Ricardo ,Ya visito la agencia,Ya se ingreso solicitud,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Aldo Perz ,NO ESPECIFICADO,Activo ,0.8,0.0,0.0,0.0,Mauricio ,Ya nos visito el dia sabado 14 de junio ,Ya tiene credito aprobado en dorada ,Ya realizo prueba de manejo,Recibio la atencios ,Se asigna en la visita
+Saul ,NO ESPECIFICADO,David ,NO ESPECIFICADO,Venta ,0.9,1.0,0.0,1.0,Pedro ,Ya nnos visito su esposa el dia 17 ,El esposo viene el viernes y nos deja papeles ,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Manuel Portillo,NO ESPECIFICADO,Finalizado ,0.7,0.0,0.0,0.0,Gerencia ,Nos visito el dia 16 de junio,Ya hay solicitud de credito ,Si hubo prueba de manejo,Recibio la atenciao,Se asgino hasta la visita en piso 
+Antonio,NO ESPECIFICADO,Jaime Juarez,NO ESPECIFICADO,Acitvo ,0.05,1.0,1.0,0.0,Mauricio ,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Pedro Jesus  Pestana Castillo ,NO ESPECIFICADO,Acitvo ,0.7,1.0,1.0,0.0,Victor ,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Maximo Fernandez/Fabiana,NO ESPECIFICADO,Venta ,0.9,1.0,1.0,1.0,Pedro ,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Anabell,NO ESPECIFICADO,Venta,0.9,1.0,1.0,1.0,Pedro,Lead de mes atras ,Ya esta en proceso,Ya se realizo prueba de manejo,Recibio la atenciao,Se asigna por que se conocio en plaza 
+Antonio,NO ESPECIFICADO,Benjamin/ Element empresa,NO ESPECIFICADO,Venta ,0.9,1.0,1.0,1.0,Alan,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Luis Carlos Gomez ,NO ESPECIFICADO,Activo,0.5,1.0,1.0,0.0,Marcos Coca,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Jesus Morales,NO ESPECIFICADO,Venta ,0.7,1.0,1.0,1.0,Victor,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Rossana ,NO ESPECIFICADO,Finalizado ,0.8,1.0,1.0,0.0,Miguel,Ya nos visito el dia 23 de Junio ,Ya esta pre-aprobado ,Ya realizo PDM,Recibio la atencion,Se asigna en la visita 
+Antonio ,NO ESPECIFICADO,Parmenides Ortiz,NO ESPECIFICADO,Acitvo ,0.7,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Miguel Angel,NO ESPECIFICADO,Acitvo ,0.7,1.0,1.0,0.0,Mauricio ,Ya visito la agencia,Ya esta pre aprobado,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul,NO ESPECIFICADO,Jose Miguel,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio,Ya nos visito el dia 27 de junio,En proceso,Ya realizo la prueba de manejo ,Si recibio la atencion ,se asigno hasta la visita de piso 
+Antonio,NO ESPECIFICADO,Olivia rascon sosa,NO ESPECIFICADO,Acitvo ,0.6,1.0,1.0,1.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Mireya Eugenia Ceron,NO ESPECIFICADO,Acitvo ,0.6,1.0,1.0,1.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Arturo Alcantar,NO ESPECIFICADO,Acitvo ,0.7,1.0,1.0,0.0,Aurelio ,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Hugo,NO ESPECIFICADO,Activo ,0.6,0.0,0.0,0.0,Alan ,Ya nos visito el dia 30 de junio ,Ya esta en proceso ,Ya se realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita 
+NO ESPECIFICADO,NO ESPECIFICADO,Julio,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Saul ,NO ESPECIFICADO,Hugo Martines ,NO ESPECIFICADO,Activo ,0.6,1.0,1.0,0.0,Alan,Ya nos visito el dia 01 de Juio,Esta en proceso por ensueño,Si realizo la prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Heriberto Solis Perez,NO ESPECIFICADO,Activo,0.6,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Julio Jimenez,NO ESPECIFICADO,Activo,0.7,1.0,1.0,1.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Edgar Corte ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Carlos Texis,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Grabiel Zamora ,NO ESPECIFICADO,Activo ,0.9,1.0,1.0,0.0,Mauricio ,Ya nos visito el dia 05/julio,Esta en proceso,Esta en proceso,Esta en proceso,Se  asigna en visita
+Saul ,NO ESPECIFICADO,Ivan ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Nos vista lunes 7,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Saul,NO ESPECIFICADO,Anthony,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Nos visita el sabado 5,Ya nos visito ,Ya esta la solicitud ,Ya realizo la prueba de manejo ,Esta en proceso,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Ernesto Vega,NO ESPECIFICADO,Activo,0.8,1.0,1.0,1.0,Alan Gonzalez,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Hector Cortes ,NO ESPECIFICADO,Activo ,0.85,1.0,0.0,0.0,Alan Gonzalez,Ya nos visito,Esta en proceso, Ya realizo la prueba de manejo ,Recibio la atencios ,Se asigna en la visita 
+Antonio,NO ESPECIFICADO,Gabriel,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Fausto,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,0.0,Ricardo ,Ya nos visito el dia 11 de Julio ,Ya esta en proceso ,Ya realizo la prueba de manejo ,Recibio la atencios ,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Javer Moreno,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Llego al cierre del dia,Recibio la atencion,Se asigna en la visita
+Saul,NO ESPECIFICADO,Roberto Paz Rojano ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio ,Ya nos visito el dia 15 Julio ,Ya esta en proceso ,El cliente comenta que no queria manejar la unidad ,Recibio la atencion ,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Alfonso ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro Antonio ,Ya nos visito el dia 16 de julio ,Ya esta en proceso ,Si hubo prueba de manejo ,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Antonio/Talia,NO ESPECIFICADO,Acitvo ,0.8,0.0,1.0,1.0,Pedro Antonio ,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Marisol Luna,NO ESPECIFICADO,Acitvo ,0.8,1.0,1.0,0.0,Aurelio ,Ya visito la agencia,Autorizada,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Erick ,NO ESPECIFICADO,Finalizado ,0.7,1.0,1.0,0.0,Aurelio ,Ya visito la agencia ,El credito fue rachazado ,realizo prueba de manejo ,Recibio la atencion ,Se asigna en la visita 
+Saul,NO ESPECIFICADO,Karla ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Ignacio ,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita 
+Antonio,NO ESPECIFICADO,Jose Hermenegildo ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro Antonio ,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Jossmarr  Csm Gil ,NO ESPECIFICADO,Activo,0.9,1.0,1.0,1.0,Marcos coca,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Guillermina ,NO ESPECIFICADO,Activo ,0.9,1.0,1.0,0.0,Victor ,Ya visito la agencia,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Lorenzo Coyotl ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Patricia Rios,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Pedro Antonio ,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Armando Alvarez Morales,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Juan Manuel Infante,NO ESPECIFICADO,Activo,0.85,1.0,1.0,0.0,Marcos coca,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul,NO ESPECIFICADO,Gustavo Rojas Garcia,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,0.0,Victor ,Ya visito la agencia,Si hay solicitud de credito ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul,NO ESPECIFICADO,Mauricio Garcia,NO ESPECIFICADO,Activo ,0.75,1.0,1.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Susana Morales Gutierrez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Alan Gonzalez,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Valerio Figueroa,NO ESPECIFICADO,Activo ,0.8,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Sr Martinez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Marcos coca,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,German Hernandez,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Ignacio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Saul ,NO ESPECIFICADO,Oscar,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Daniel ,Ya visito la agencia,Ya esta en proceso,No habia Unidad Demo,Recibio la atencion ,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Alvaro Vega Tobón,NO ESPECIFICADO,Activo,0.8,1.0,1.0,1.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,Agosto,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Manolin Marin  ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mercedes,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana ,NO ESPECIFICADO,Abraham Fernandez ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mercedes,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Karina Madrid,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mercedes,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Iram Sanchez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Gilberto,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Marta Gomez,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Alan/Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana,NO ESPECIFICADO,Norma Cruz,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Ricardo,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Ryan Pacheco ,NO ESPECIFICADO,Activo,0.9,1.0,1.0,1.0,Pedro,Ya visito la agencia ,NO ESPECIFICADO,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita 
+Antonio,NO ESPECIFICADO,Miguel Edgar Ayllon,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Jesus Ramirez,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana ,NO ESPECIFICADO,Jose Frein Romero Vega ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Alan,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Javier Garcia ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio ,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Angelica Tejeda,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Ariel Macbeth Fierro Lima,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Robert Lopez,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Eduardo Solis,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana,NO ESPECIFICADO,Margarita Rodriguez,NO ESPECIFICADO,Finalizado,0.5,0.0,0.0,0.0,Alan,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jhonny Frost ,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Alan,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Obed Garcia ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Alan,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Nazario Garcia,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Aurelio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Edson Jair,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Victor,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Oscar Daniel Cuautli LÃÂÃÂÃ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Victor,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Ruben Quiroz ,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Mauricio,Ya visito la agencia ,Ya este en proceso ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Hipolito Leandro Funes ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Ruben Rafael Lozada ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana,NO ESPECIFICADO,Fabi?n Zaldivar Arres ,NO ESPECIFICADO,Activo ,0.8,1.0,0.0,0.0,Maurico,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Alejandro Sosa,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Evangelina Rojas Juarez ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mercedes,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Curro,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Maurico,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Gabino Arrieta ,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Aldo Anzures Martinez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Ricardo,Ya visito la agencia ,NO ESPECIFICADO,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,antonio pavon garcia,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Marcos,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Andres Felipe ,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Marcos,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Elizabeth  Toledo ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Marcos,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,JUAN ANTONIO CASTELAN SANTIAGO,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,VICTOR,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Luis Angel Ramos,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Jeamy Custom,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana ,NO ESPECIFICADO,Julia María Navarrete Carreño,NO ESPECIFICADO,Activo ,0.8,1.0,0.0,0.0,Marcos,Ya visito  la agencia ,NO ESPECIFICADO,Ya realizo prueba de manejo ,Recibio la atencion,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Ozair Viveros,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,VICTOR,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana,NO ESPECIFICADO,Yaimy  Guiterrez ,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,VICTOR,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Orlando Delgado ,NO ESPECIFICADO,Activo,0.5,1.0,0.0,0.0,Maurico,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,Rodrigo.e.jim,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,"Gabriel  Franco , Vazquez",NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Marisol Luna  Angeles,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Antonio,NO ESPECIFICADO,"Marcos Benjamin Oviedo, Moreno",NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,Fernando Pacheco ,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+SEPTIEMBRE,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Johann Arevalo Zaragoza,NO ESPECIFICADO,Activo,0.6,1.0,1.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,Alejandro Valentin,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Alan,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,"Maria  Dolores , Rueda ",NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Ignacio,Videollamada,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Nahum Montiel,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Alan,Videollamada,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Juan,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Comercializadora   Y Distribuidora,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,Juan Aguilar Moreno ,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Mercedes,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jorge Luis,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mercedes,Videollamada,Ya esta en proceso,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Ricardo,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Mercedes,Ya visita la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Miguel Angel Cuenca Perez,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,Eloy Perez Gracia,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Alan,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Oscar Campech,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Julio Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita
+Ana,NO ESPECIFICADO,Levy Carrillo,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Julio Cesar,Ya visito la agencia,NO ESPECIFICADO,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita3
+Antonio,NO ESPECIFICADO,Monserrat Vivar Garcia,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia,NO ESPECIFICADO,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana,NO ESPECIFICADO,Erwin Castaneda  ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Pedro Antonio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Adriel Zenteno,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Mary Luz Carrillo Eliosa,NO ESPECIFICADO,NO ESPECIFICADO,0.7,1.0,0.0,0.0,Marcos,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Sergio   Contreras ,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Maurico,Videollamada,Ya esta en proceso ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Alejandro Huerta Fuentes,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Felipe Sanchez/sigmundo,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Salvador Flores,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Antonio,NO ESPECIFICADO,Marco Antonio  Altamirano Conde ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana ,NO ESPECIFICADO,Josue  Heron  Lopez,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Yoni Maravilla,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,German Leon Sanchez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Alan,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,Eddie Fb ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,ISACHIFT117,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Marcos,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Gaviota Alvarez,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Marcos,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Carlos Leonel  Bautista  ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Marcos  Maldonado ,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Julio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,"Edmon   Abdala ,  ",NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,Antelmo Flores Guevara,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Ignacio,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Jose Eduardo Alonso ,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Aurelio ,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Omar Aguilar Teyssier,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,Sarai Ruiz,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,Jesus Colorado,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,"Juan Manuel Mendoza, Hernandez",NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Julio,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Martha Fernanda Garcia,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Clau,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Mauricio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Javier Garcia Amaya,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana,NO ESPECIFICADO,"Joaquin Rodrigo Arias, Rios",NO ESPECIFICADO,Activo,0.5,1.0,0.0,0.0,Julio,Ya visito la agencia ,NO ESPECIFICADO,Ya realizo prueba de manejo,Recibio la atencion,Se asigna en la visita
+Ana ,NO ESPECIFICADO,Jesus Monreal,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita 
+Ana,NO ESPECIFICADO,Carlos Rodriguez Perez Rodr?guez P?rez ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita 
+Ana ,NO ESPECIFICADO,Julio Cesar Vega ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,Recibio la atencion ,Se asigna en la visita 
+Ana,NO ESPECIFICADO,Ivan Garcia,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion ,Se asigna en la visita 
+Antonio,NO ESPECIFICADO,Jose De Jesus  Perez,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Ricardo  Arenas,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,"Miguel  Irigoyen, ",NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio ,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Rene Angel Bellizzi ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Laura Ivonne Martinez ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Alejandro Olivares,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Mercedes,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Felipe  Tepale,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Ignacio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Juan Carlos Miguel ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Jesus Manuel  Rios,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Mauricio ,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Nicolas Contreras,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+ana,NO ESPECIFICADO,"Jose De Jesus  Perez , ",NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,"Jose Miguel  Cosme, Martinez",NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Juan Aguilar Moreno ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mercedes,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Adriel Zenteno ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Ana,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Jose Eduardo Toriz Bustos ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Alan,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,VANNESSA LIZETTE PEREZ CARRANZA,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Juan  Lopez Cruz ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Ricardo,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,NADIA LOPEZ GABRIEL,NO ESPECIFICADO,Activo,0.8,0.0,0.0,1.0,Mauricio,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+OCTUBRE,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,"Sixto Tito  Guzman, Varela",NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Jhosslan,Ya visit la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rogelio Hernandez,NO ESPECIFICADO,Activo,0.95,1.0,1.0,1.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Juan Francisco Olvera Alarcon,NO ESPECIFICADO,Ativo,0.7,0.0,1.0,0.0,Ignacio,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Gonzalo Chavez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Jesus Gilbert  Cano ,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Eliseo Huerta,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Javier  Reyes,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Jhosslan,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Joaquin Moreno,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Alan,Ya visito la agencia ,Ya esta en proceso ,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,Jose  Luis   Salazar  ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Jose Luis Pelcastre,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Ignacio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Jennifer,NO ESPECIFICADO,Activo,0.6,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Enrique  Enrique  Herrera,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Julio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Ivan Emilio,NO ESPECIFICADO,Activo,0.85,0.0,1.0,0.0,Antonio,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose Abraham Zamora Arenas,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Ricardo,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Gustavo Rojas Garcia,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana ,NO ESPECIFICADO,Carmen  Ortega ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Raul Delgado,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Alan,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Adan Fuentes ,NO ESPECIFICADO,Activo,0.85,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Jose Reyes,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo ,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Humberto Maldonado Garcia,NO ESPECIFICADO,Activo,0.65,1.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Antonio,NO ESPECIFICADO,Miguel Vasquez San Pablo ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Carolina Ortega,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Alejandro Vivas,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Jose Manuel Martinez Rodriguez,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Juan mercado González,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Omar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Martin Magdaleno  Rodriguez ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Omar,Ya visito la agencia,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Christian Capetillo,NO ESPECIFICADO,Activo,0.8,0.0,1.0,1.0,Omar,Ya visito la agencia,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jose Manuel Morales Gomez,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Omar,Ya visito la agencia ,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Orlando  Cuahutle,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Julio,Ya visito la agencia,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Joselin Ramirez  Escobar,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Alan,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Rafael Davila,NO ESPECIFICADO,Activo,0.65,1.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Felix Luna Baleon,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Jhoslan,Ya visito la agencia,Ya esta en proceso,NO ESPECIFICADO,Recibio la atencion,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Luis Munoz ,NO ESPECIFICADO,Activo ,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Monserrat Torres,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Omar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Alberto Acocal ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Diego Martinez,NO ESPECIFICADO,Activo,0.9,0.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Cesar Cabrera Ortega ,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Diana  Hernandez ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Francisco  Mier ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Margarita Diaz Garcia ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,1.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Teresa Guadalupe  Guillen Venegas,NO ESPECIFICADO,Activo,0.75,0.0,1.0,1.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Adair Lopez,NO ESPECIFICADO,Activo,0.6,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jairo Samuel  Pineda Velasquez,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,"Miriam Lizbeth Ruiz, Zamudio",NO ESPECIFICADO,Activo,0.85,0.0,1.0,0.0,Nancy,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Imelda  Valencia  Sanchez,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Luis  Jorge , ",NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Ignacio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Waldo Pichon ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Taide Cordoba, Sandoval",NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Sandi  Hernandez , ",NO ESPECIFICADO,Activo,0.85,0.0,1.0,0.0,Ignacio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Adriana  Zarate, Apolinar",NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Victor  Lorenzana ,NO ESPECIFICADO,Activo,0.65,1.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Antonio Ojeda  , ",NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Mario Alberto Medrano Mayo,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Antonio De Jesus Lima Hernandez,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,"Antonio  Lopez, ",NO ESPECIFICADO,Activo,0.8,0.0,1.0,1.0,Marcos,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Todoro Lopez, ",NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Martin Vazquez  , ",NO ESPECIFICADO,Activo,0.65,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Israel Chavez  , ",NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rocio Lopez Mesa,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+NOVIEMBRE,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Alexis  Palestina ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Omar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Vanessa  Maza ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,"Hugo Jorge  , ",NO ESPECIFICADO,Activo,0.7,1.0,1.0,1.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,"David  Torres , Ramirez ",NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Yasmin Galindo ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Ricardo  Martinez Tepox ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Ari  Valero ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion ,Se asigno en la visita 
+Ana,NO ESPECIFICADO,Guadalupe Hernandez ,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Humberto Calixto,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,0.0,Aurelio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Isidro Ramos,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Jose Alberto ,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Andrea Hernandez Reyes,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Manuel Rodriguez ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,José Iván Sánchez Pérez,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Octavio Arvea,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Mario Negrete Juarez ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Juan Gonzales ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Alan,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Marcial   Sanchez   ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jesus Ivan Ibarra Robles,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Juan Antonio  Cid  Reynoso  ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Cesar Cabrera Ortega ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose De Jesus  Franco Saldana ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Ricardo ,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose C Tecnom ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Rene Beguerisse Torres,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Jose Ramon Marquez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Ramsey Tecnom,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Mauricio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jorge Ariza,NO ESPECIFICADO,Activo,0.9,1.0,1.0,0.0,Victor,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Manuel  Vinaz, ",NO ESPECIFICADO,Activo,0.9,1.0,1.0,0.0,Omar,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Efrain Zamudio ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rivera Castillo,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Alan Quintero Munive,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Pedro,Ya visito la agencia ,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Omar Garcia Vazquez,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia ,NO ESPECIFICADO,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Victor Arrroyo Tecnom,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Pedro,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Hugo Jirge Regalado Castaneda,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Arizbeck  Ortiz, ",NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"David  Torres , Ramirez ",NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Vanessa  Maza ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,1.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Hugo Jirge Regalado  Castaneda ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Jean  Simoni, ",NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Omar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Gustavo Rojas ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Rafael  Chocolatl, Cervantes",NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Dionisio Arce, Martinez",NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Mauel  Ramirez ,NO ESPECIFICADO,Activo ,0.7,0.0,1.0,0.0,Julio Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Roberto Carlos Parra, Castelan",NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Julio Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jose Luis Martinez,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Oscar  Arroyo, ",NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Hector Alejandro Gonzalez Tapia  , ",NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Cristian Ocampo ,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Ignacio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Gloria Elena  Benavides, ",NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Nancy,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Efrain Zamudio ,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Carolina  Ortega ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,"Hector Miguel  Fernandez , ",NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+DICIEMBRE,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Sr. Elvis fb,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Magdaleno,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Cerezo Honorato,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Laura Garcia,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Sr. Francisco Cianca,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Jose De Jesus Perez Hernandez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose Abraham,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jose Luis Rojas Aguilar,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Ignacio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,"Sr. Roberto Loeza
+",NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Nancy,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Ale Arellano,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Eugenio De Las Heras B,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Francisco/Maria del Sol,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Filiberto González Guarneros,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Omar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Jose Alberto,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Luciano Valdès,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Agustin,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO, MIGUEL SANTAMARIA MORALES,NO ESPECIFICADO,Activo,0.9,1.0,0.0,0.0,Cesar ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose Luis Guevara,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Dario Castillo,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Sixto Tito,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Antonio Sanchez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Marco Antonio,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Andy,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Nancy,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Hugo,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Nancy,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Vicente Acosta,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Luis Lopez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Lalo Diaz,NO ESPECIFICADO,Activo,0.9,1.0,1.0,0.0,Victor,Ya visito la agencia                              ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Julián García,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mauricio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Rigoberto Salazar,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rodriguez Perslta,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Diana Paola Cervantes Márquez,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Mahe Aguilar,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana ,NO ESPECIFICADO,Eliut t,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Julio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Edward T,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Julio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Mtro Milton,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Cesar,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,"Maria Elena  Sanchez , Perez ",NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Pedro,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Oscar Bautista,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Adrian Paadilla,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Ricardo,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Gregorio Roldan Garcia,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Manuel Baltazar,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Carlos Mungia,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Edith Gonzalez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Guillermo Canto,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Ricardo,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Gabriel Meza,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Jose Miguel,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Cesar Pestaña,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Carlos Ignacio,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Carlos,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+2026-01-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Miguel Ramirez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Marcela Ramírez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rafael Lopez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Irma Juarez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Elizabeth,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jimmy T,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Misael  Rodriguez ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Ignacio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,"Cesar  C ,  ",NO ESPECIFICADO,Activo,0.9,1.0,1.0,1.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Mireya,NO ESPECIFICADO,Activo,0.9,1.0,1.0,1.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Liliana Alvarez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rodrigo P,NO ESPECIFICADO,Activo,0.9,0.0,0.0,0.0,Carlos Mejia/ pachuca,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Alfonso Ibañez Olmos,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Guillermo Hernandez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Nanacy,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Roman Aguilar,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,NATANAEL OLVERA San Pablo,NO ESPECIFICADO,Activo,0.7,1.0,1.0,0.0,Victor,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Lau T,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose Luis Dominguez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Aurelio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Juan FLores,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Omar  Cuautle,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Julio Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Luis Angel l Rojas Lecona,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Cesar,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Joe Carrera,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Julio Cesar,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,ana CAROLINA CAMPO,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Ricardo,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Sadrac  Acostha ,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Ricardo,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Alejandra Martinez,NO ESPECIFICADO,Activo,0.9,0.0,0.0,0.0,Alan,FORANEA VERACRUZ,Ya esta en proceso,FORANEA VERACRUZ,FORANEA VERACRUZ,Se asigno por SC
+Antonio,NO ESPECIFICADO,Ericka Huerta Viveros,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,FORANEA VERACRUZ,Se asigno por SC
+Antonio,NO ESPECIFICADO,EDGAR ARCOS,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,FORANEA VERACRUZ,Se asigno por SC
+Antonio,NO ESPECIFICADO,Julio Guzmán,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,FORANEA VERACRUZ,Se asigno por SC
+Ana,NO ESPECIFICADO,Sadrac Acosta,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Pedro,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Darth V,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Pedro,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,JUAN VALDEZ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Alan,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Lidio Sandoval Vazquez,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,NO ESPECIFICADO,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Julio Cesar,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,FORANEA VERACRUZ,Se asigno por SC
+Ana,NO ESPECIFICADO,Luis Aldana,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Carlos Mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,CARLOS ERNESTO PAREDES,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Demetrio  Zamara,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Mauricio,Ya visito la agencua,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Roberto De Jesus Lopez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Alan,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+2026-02-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Sergio Cebada,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Orlando Peralta,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro Antonio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,jose angel varela,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,ANA MARIA NIETO,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Nitzel Zempoaltecatl,NO ESPECIFICADO,Activo,0.9,0.0,0.0,0.0,Cesar Pestaña,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Sergio ortega,NO ESPECIFICADO,Activo,0.9,1.0,1.0,1.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Ramón Antonio,NO ESPECIFICADO,Activo,0.6,1.0,1.0,1.0,Pedro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Cuautemoc Paramo Prado,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Josafat Cuapio,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,NO ESPECIFICADO,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Gilberto Fr,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Carlos Hernandez,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Sergio Gonzalez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Carlos Mejia,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Adolfo Aguilar,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Victor,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Antonio De Jesús Lima Hernández,NO ESPECIFICADO,Activo,0.6,0.0,1.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Cesar M,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Martín Vázquez,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,Victor,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Pimentel Eleuterio,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,Cesar Pestaña,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Frida T,NO ESPECIFICADO,Activo,0.9,1.0,1.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Alicia Avila,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Julio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Carlos Lozano Ramos,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Julio ,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,MA ELENA ISABEL LEAN BURGOS-,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,0.0,AURELIO,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Miguel Galindo Aburto,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Omar Reyes,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Julio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Fernando Tellez,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Carlos Hdz,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Rey Hernandez,NO ESPECIFICADO,Antonio,0.7,0.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Bety Herrera,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Carlos Hdz,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Miguel Grande,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Israel Hernández Pérez,NO ESPECIFICADO,Activo ,0.6,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,JOSE LUIS LOYA,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Victor,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Brian Michel Villegas,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Alan,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Hugo Velazquez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Videollamada,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Karen,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Carlos Hdz,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+2026-03-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Rene Osorno,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Jose Carlos Hernandez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Victor,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Oscar Ezpinoza,NO ESPECIFICADO,Activo ,0.6,1.0,0.0,0.0,Pedro Gonzalez,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Cesar Chavez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Miguel Angel Ramirez Avalos,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Aurelio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Ana Paola,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,1.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jack Joaquín Sabina Zárate Juárez,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Adrian Cristobal,NO ESPECIFICADO,Activo ,0.7,0.0,1.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,PRE HOGAR,NO ESPECIFICADO,Activo,0.7,1.0,0.0,1.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Maura Gonzalez,NO ESPECIFICADO,Activo ,0.6,1.0,0.0,0.0,Alan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Carlos Nava,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Julio Cesar,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Luis arturo chora lara,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Julio Cesar,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose Isidro,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Julio Cesar,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Sergio,NO ESPECIFICADO,Activio,0.8,0.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Athalia,NO ESPECIFICADO,Activo ,0.9,0.0,0.0,1.0,Cesar Pestaña,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Alfonso Ramirez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Pedro Gonzalez,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+2026-04-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Carlos León,NO ESPECIFICADO,Activo ,0.7,0.0,0.0,0.0,Pedro Gonzalez,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Jesus P,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Carlos Mejia,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,JUAN DE DIOS NAVARRETE MENDEZ,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Anyvia Jazmín Cruz Mendoza,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Carlos Mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,Christofer,NO ESPECIFICADO,Activo,0.65,0.0,0.0,0.0,Mauricio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Simon Vega Aquiahuatl,NO ESPECIFICADO,Activo,0.7,0.0,1.0,0.0,Vanny,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,HECTOR JIMÉNEZ ALDAY,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jhonathan Bravo,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Maurico,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Cristobal,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Antonio,NO ESPECIFICADO,MARÍA DEL CARMEN GRADOS,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Aurelio,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Alejandro Cruz Adabache,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Alvaro,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Juan José castellon,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Ivan,Ya visito la agencia,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Antonio,NO ESPECIFICADO,Dianarely Marquez,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Mauricio,SC,Ya esta en proceso,Ya realizo prueba de manejo,Recibio la atencion,Se asigno en la visita
+Ana,NO ESPECIFICADO,Dr Julio Cesar,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Vanny,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,David Omar Damián González,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Victor,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Arturo Delgado García,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Victor,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Mario Moreno,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Victor Luciano Huerta Acosta Huerta,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Roberto Aguilar,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Julio ,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Rulo Vera,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Nayeli,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Rafael Cázares,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Julio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Antonio Escalona ,NO ESPECIFICADO,Activo ,0.5,1.0,1.0,0.0,Pedro Gonzalez ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Martin Ortuño ,NO ESPECIFICADO,Activo ,0.7,0.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Salvador Jasso ,NO ESPECIFICADO,Activo ,0.3,1.0,0.0,0.0,Mauricio ,Ya visito la agencia,depende del padres ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Luis Pelcastre ,NO ESPECIFICADO,Activo,0.3,0.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Santa Garcia ,NO ESPECIFICADO,Activo,0.5,1.0,1.0,0.0,Carlos Hernandez ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Gamaliel Vega ,NO ESPECIFICADO,Activo,0.5,1.0,1.0,1.0,Pedro ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Victor Hugo Narvaez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,EDGAR SILES,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Julio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,JAIRO ROJAS,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Pedro ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Carlos Perez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Arnold perales,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Carlos Mejia,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Said Azpeitia Blanco,NO ESPECIFICADO,Activo-,0.7,0.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Ricardo Gutierrez,NO ESPECIFICADO,Activo-,0.8,1.0,0.0,1.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Jorge de gante,NO ESPECIFICADO,Activo-,0.75,1.0,1.0,0.0,Pedro ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Javier Aguilar ,NO ESPECIFICADO,Activo-,0.75,0.0,0.0,0.0,Pedro ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Marco Antonio Valencia ,NO ESPECIFICADO,Activo-,0.7,1.0,1.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,NO ESPECIFICADO,Rocio Cortes ,NO ESPECIFICADO,Activo-,0.5,1.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Armando Uribe Torres,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Carlos Mejia,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Elias Dias Salgado ,NO ESPECIFICADO,Activo ,0.5,1.0,1.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,andres Domínguez,NO ESPECIFICADO,Activo,0.6,1.0,0.0,0.0,Fatima,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Rafael Sanchez,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Carlos Herrera,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Daniel Morales Hernández,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Julio Cesar,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jehu Rodriguez,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio,Ya visto la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Juan Pablo Castellanos ,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Victor Sanchez ,Ya visto la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Pablo Archundia López,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,JOSE LUIS,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Mauricio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,Alejandro Tapia Rueda,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Carlos,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,Angel Perez,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,Julio Lopez,NO ESPECIFICADO,Activo,0.5,1.0,0.0,0.0,Pedro Gonzalez,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,Miguel Antonio Fernandez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,Alejandro Sanchez,NO ESPECIFICADO,Activo,0.3,0.0,0.0,0.0,Julio Cesar,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,Cesar Palafox,NO ESPECIFICADO,Activo,0.3,0.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,HUGO BADILLO,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Alvaro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+2026-05-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Alan Guerrero ,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Mauricio ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Larrisa Oidor ,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,1.0,0.0,Mauricio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Jorge Duran ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Pedro ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Hector Reyes ,NO ESPECIFICADO,NO ESPECIFICADO,0.75,1.0,1.0,0.0,Pedro ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Leo Rodríguez,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Mauricio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Neftali Lima Sanchez,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Julio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,NO ESPECIFICADO,Alhdair Bonifacio Ramos ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Victor ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,NO ESPECIFICADO,Gary Hernandez ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Vanny ,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Edgar Alejandro,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Aurelio,Ya visito la agencia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Celestino Olivares Flores,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Margarita Martìnez Mirand,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Mauricio,Ya visito la agencia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Armando Uribe Torres-,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jose F,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jesus Flores sanchez,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Pedrp,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,JOSE IGNACIO,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Fernando Duran ,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Guillermo Benavides ,NO ESPECIFICADO,activo,0.75,1.0,1.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Hugo Franco ,NO ESPECIFICADO,activo,0.75,1.0,0.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Luis Enrique Palomares ,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Aurelio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Edgar Alejandro,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Eduardo Apodaca Espinosa,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Marco xs,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,JOSE SANCHEZ,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Roberto Garcia ,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Gustavo Melendez,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Ruben Lopez ,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Mario ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Jaime trejo ,NO ESPECIFICADO,Activo ,0.7,1.0,1.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,NO ESPECIFICADO,Alma Sanchez ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Carlos Cervantes ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Mauricio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Santa Garcia ,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,1.0,Carlos ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Raul Miranda ,NO ESPECIFICADO,Activo ,1.0,0.0,1.0,1.0,Mauricio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Juan Manuel Hernández,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Ramon Castro Vite,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Ernesto Pachuca,NO ESPECIFICADO,Activo,0.75,0.0,1.0,0.0,Carlos Mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Adalyn montiel morales,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,EVERT VALVERDE JIMENEZ,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Mario,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Benjamin Sanchez,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Quiroz Daniel,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Mauricio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Armando Briones ,NO ESPECIFICADO,Activo ,0.5,0.0,1.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Salomon Sanchyez,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Adriana F,NO ESPECIFICADO,Activo,0.75,1.0,0.0,0.0,Carlos Mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Angel Romo,NO ESPECIFICADO,NO ESPECIFICADO,0.75,1.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Juan Carlos Carreto ,NO ESPECIFICADO,NO ESPECIFICADO,0.5,0.0,1.0,0.0,pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Alberto SR,NO ESPECIFICADO,NO ESPECIFICADO,0.5,0.0,1.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Sebastian F,NO ESPECIFICADO,NO ESPECIFICADO,0.75,1.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jorge G,NO ESPECIFICADO,NO ESPECIFICADO,0.75,1.0,1.0,0.0,Victor,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Fernando Zárate ,NO ESPECIFICADO,Activo ,0.7,1.0,1.0,0.0,Victor ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,NO ESPECIFICADO,Karla Marquez ,NO ESPECIFICADO,Activo ,0.7,0.0,0.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,ansony f,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Jorge A Quiroz,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Michel Taja ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Aurelio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Jairo Rodriguez ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Victro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Arturo Lopez ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,NO ESPECIFICADO,Yolanda Castellanos ,NO ESPECIFICADO,Activo ,1.0,0.0,1.0,1.0,Victor ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,NO ESPECIFICADO,Juan Roque,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,NO ESPECIFICADO,Maria guadalupe Serrano ,NO ESPECIFICADO,Activo ,1.0,0.0,0.0,1.0,Victor ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,MARCO ANTONIO CHARTUNI,NO ESPECIFICADO,Activo,0.8,0.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Alexey ,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,0.0,Ana,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,NO ESPECIFICADO,Brenda Lucero,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,0.0,VICTOR,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+2026-06-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-01,Francisco Cacho ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Mario ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-01,Guillermo Hernandez ,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,0.0,Pedro Antonio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-02,Roberto Quintana ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-03,Karla Marquez ,NO ESPECIFICADO,Activo ,1.0,0.0,0.0,1.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,2026-06-01,Javier Juarez Solano,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-03,Ommar Herrera,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Carlos mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-04,Andres Cuevas,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Carlos Mejia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-05,Fernanda Lopez,NO ESPECIFICADO,Activo,0.8,1.0,1.0,0.0,Ignacio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-02,Jose,NO ESPECIFICADO,Activo,0.75,0.0,0.0,0.0,Llamada,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio,2026-06-06,Gregorio Tlapanco ,NO ESPECIFICADO,Activo ,0.75,0.0,0.0,0.0,Mario Varela,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-12,Ivan Bravo ,NO ESPECIFICADO,Activo ,0.5,1.0,1.0,1.0,Mario Varela ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-12,Angelica Briones ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Julio Cesar ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-12,Juan Alberto Vargas ,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,0.0,Mario Varela ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-17,Moises ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-10,LUIS CASTILLO,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Fer,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-12,Eder Hernandez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-13,Alberto Madrigal,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Pedro Antonio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-06,Jesus Adelfo Hernandez Montiel,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Julio Cesar,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-16,Eduardo Delón Páez,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-10,LUIS FERNANDO SANCHEZ QUIROZ,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Mario,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-05,Ommar Herrera,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Carlos Mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-06,Jaime Davila Baez,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-19,Jan cx,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Carlos Mejia ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-16,BERNARDO ALCARAZ MORALES,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-07,Juan Carlos García Hernández,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Carlos Mejia,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-15,Benjamin Mendez,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-06,Jesus F,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Fer F,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-28,Sergio Flores,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-28,Sofia polo,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-29,Jorge Canche ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Ignacio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,2026-06-28,Octavio Perez ,NO ESPECIFICADO,Activo ,0.7,0.0,1.0,0.0,Pedro Antonio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-28,Adelina Khalikova ,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Pedro Antonio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-27,Roberto Luna Rosas ,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,1.0,Pedro Antonio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-19,Miguel Martinez ,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-20,Humberto Valencia ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Aurelio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-19,Propescto Orizaba ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,2026-06-24,Paul Kehrli,NO ESPECIFICADO,Activo,0.6,0.0,0.0,0.0,Pedro Antonio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,2026-06-15,Benjamin Mendez,NO ESPECIFICADO,Activo ,0.7,0.0,0.0,0.0,Vanny,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-06,Reynaldo Cobos ,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Ulises,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-20,Arturo Moreno ,NO ESPECIFICADO,Activo,0.5,0.0,0.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-17,Moises Hdez,NO ESPECIFICADO,Activo,0.7,0.0,0.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+2027-07-01 00:00:00,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-04,Arquimedes Rugerio ,NO ESPECIFICADO,Activo ,0.6,1.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-06-04,Victor Manuel Diaz Ortiz ,NO ESPECIFICADO,Activo ,0.6,1.0,0.0,0.0,Cesar Pestaña,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-06-02,Margarita Romero Castillo,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,0.0,Pedro Antonio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-07,Eder Chavez,NO ESPECIFICADO,Activo ,0.7,1.0,0.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-07,Alejandro VELAZQUEZ,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-11,Miguel irigoyen,NO ESPECIFICADO,Activo ,0.8,0.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-08,Jose Hernandez Gonzalez,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-09,Oswaldo Rueda ,NO ESPECIFICADO,Activo ,0.75,1.0,1.0,0.0,Pedro ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-10,Arturo Mendez ,NO ESPECIFICADO,Activo ,0.75,1.0,0.0,0.0,Mauricio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-08,Ruben Vargas,NO ESPECIFICADO,Acrivo,0.8,1.0,1.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,2026-07-04,Edgar Herrera,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Fatima,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,2026-07-14,luis Hernandez,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-14,Omar Garcia ,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-13,Rosaura Mendez Quechol ,NO ESPECIFICADO,Activo ,1.0,0.0,0.0,1.0,Mauricio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-14,Alfonso f,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-10,Lizbeth Garcia,NO ESPECIFICADO,Activo,0.7,1.0,0.0,0.0,Julio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana ,2026-07-11,Mike Mora,NO ESPECIFICADO,Activo,0.9,0.0,1.0,0.0,Alfredo,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-14,Azucena de Jesus machorro arreola,NO ESPECIFICADO,Activo,1.0,1.0,1.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-13,Jose F,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-16,Daniel Padilla,NO ESPECIFICADO,Activo,0.9,1.0,1.0,0.0,Fernanda,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2025-07-16,Juan Carazo Juan Carazo,NO ESPECIFICADO,Activo,0.8,0.0,0.0,0.0,Pedro,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-16,MARIBEL BARRON,NO ESPECIFICADO,Activo,0.9,1.0,0.0,0.0,Mario,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Igancio ,2026-07-17,Bernardo Ayuso ,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,Nayeli ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-16,Victor Garcai ,NO ESPECIFICADO,NO ESPECIFICADO,0.75,0.0,0.0,0.0,Alfredo ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-18,Johancarlo Islas ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Julio Cesar ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-16,Margaret Silva Serrano,NO ESPECIFICADO,Activo,0.8,1.0,0.0,0.0,Nayeli,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-21,Carlos Balderrama ,NO ESPECIFICADO,Activo ,0.5,1.0,1.0,1.0,Mario Varela ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-21,Andrés Netzahuatl ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Mauricio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-22,Arat Israel,NO ESPECIFICADO,Activo,0.75,1.0,1.0,0.0,Aurelio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ana,2026-07-22,Maira Escalante,NO ESPECIFICADO,Activo ,0.8,1.0,1.0,0.0,Pedro Antonio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-22,Zaira Macip ,NO ESPECIFICADO,Activo ,0.5,0.0,0.0,0.0,Aurelio ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-27,Julio Hernandez ,NO ESPECIFICADO,Activo ,0.5,1.0,0.0,0.0,Victor ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-24,Xhunaxhi Vicente ,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,1.0,Ignacio,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
+Ignacio ,2026-07-29,DR Jairo Rodriguez Farias ,NO ESPECIFICADO,Activo ,1.0,1.0,1.0,1.0,Victor ,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO,NO ESPECIFICADO
